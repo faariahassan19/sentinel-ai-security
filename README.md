@@ -2,7 +2,7 @@
 
 A small security operations centre that runs in the browser. Machine learning models detect web attacks, phishing and network intrusions. Each alert gets a CVSS score, the security goal at risk (confidentiality, integrity or availability) and a response. A risk engine then works out what a threat costs and which control is worth buying.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/faariahassan/sentinel-ai-security/blob/main/notebooks/SentinelAI.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/faariahassan19/sentinel-ai-security/blob/main/notebooks/SentinelAI.ipynb)
 
 ![Dashboard](docs/dashboard.png)
 
